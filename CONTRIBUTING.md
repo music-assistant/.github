@@ -7,6 +7,7 @@ The process is straight-forward.
  - Fork the relevant Music Assistant repository (e.g. [server](https://github.com/music-assistant/server), [frontend](https://github.com/music-assistant/frontend), or [models](https://github.com/music-assistant/models)).
  - Write the code for your music provider, player provider, metadata provider, or plugin.
  - Ensure tests pass and pre-commit hooks succeed (`pre-commit run --all-files`).
+ - For a change to playback, a queue or a player, run it through the [end-to-end test lab](https://developers.music-assistant.io/server/test/#end-to-end-test-lab) if you have built one, and put the result in the pull request.
  - Create a Pull Request against the [**dev**](https://github.com/music-assistant/server/tree/dev) branch.
 
 ## Two ways to add a provider
