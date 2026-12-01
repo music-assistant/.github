@@ -5,13 +5,14 @@ Music Assistant is a free, opensource Media library manager that connects to you
 
 **Documentation and support**
 
-Documentation https://music-assistant.io
+* Documentation https://music-assistant.io
+* Beta Documentation https://beta.music-assistant.io
+* For issues, please go to [the issue tracker](https://github.com/music-assistant/support/issues).
+* For feature requests, please see [feature requests](https://github.com/music-assistant/support/discussions/categories/feature-requests-and-ideas).
 
-Beta Documentation https://beta.music-assistant.io
+**For developers**
 
-For issues, please go to [the issue tracker](https://github.com/music-assistant/support/issues).
-
-For feature requests, please see [feature requests](https://github.com/music-assistant/support/discussions/categories/feature-requests-and-ideas).
+Want to contribute? The [developer site](https://developers.music-assistant.io) shows how to set up the server, test a change and open a pull request. For a change to playback, the [end-to-end test lab](https://github.com/music-assistant/end-to-end-test-lab) plays your branch on virtual speakers and checks what they actually played.
 
 **AI Policy**
 
