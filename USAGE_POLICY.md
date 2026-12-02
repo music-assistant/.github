@@ -26,7 +26,7 @@ Please do not ask us to add downloading, exporting, or archiving features. Reque
 
 Contributions that connect Music Assistant to a music service must fetch audio as an ordinary client would, using the account the user has provided. Do not add code that circumvents copy protection, bypasses a subscription tier or regional availability, stores decoded audio, exposes a provider's audio address to anything outside the server, walks a service's catalogue with a request for every album, track or page, or works around a service's rate limits.
 
-Project-specific guidance for provider development lives in the [server repository](https://github.com/music-assistant/server/blob/dev/DEVELOPMENT.md).
+Project-specific guidance for provider development lives on the [contributors site](https://contributors.music-assistant.io/providers/streaming-rules/).
 
 ## An honest limit
 
