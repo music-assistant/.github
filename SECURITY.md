@@ -55,7 +55,7 @@ Security vulnerabilities in the following areas are in scope:
 - Music Assistant Server core application
 - Official Music Assistant providers (music providers, player providers, metadata providers, plugins)
 - Music Assistant Frontend (web interface)
-- Authentication and authorization mechanisms
+- Authentication and authorization mechanisms, including the roles that limit what a user or guest may do
 - API endpoints and data validation
 - Configuration handling and storage
 
@@ -72,7 +72,7 @@ The following are **not** considered security vulnerabilities:
 - **Malicious music files**: Music Assistant processes audio files provided by users and streaming services. Issues caused by intentionally malicious media files are generally out of scope unless they lead to remote code execution or significant security impact beyond local denial of service.
 - **User-installed malicious providers**: Security issues arising from users installing untrusted third-party providers.
 - **Community providers**: A provider from the community catalog is made by its own maintainer, not by Music Assistant. Report a vulnerability in it to that maintainer.
-- **Privilege escalation for authenticated users**: Music Assistant treats all authenticated users as trusted administrators with full access to the system.
+- **Actions within a role**: An administrator has full access to the system. What an administrator account can do, and what the role of a signed-in user or guest allows, is not a vulnerability. Getting past the limits of a role, or keeping access after it was taken away, is in scope.
 - **Self-inflicted vulnerabilities**: Issues caused by users intentionally misconfiguring their system or disabling security features.
 
 ## Public Disclosure & CVE Assignment
